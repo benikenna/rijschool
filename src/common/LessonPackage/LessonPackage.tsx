@@ -18,7 +18,7 @@ const package1 = [
     {
         title: "Ervaren bestuurder",
         subtitle: "Direct starten met lessen",
-        price: "€1850",
+        price: "€1887.50",
         bg: "orange.500",
         features: [
             "25 rijlessen (13x blokuur 100 minuten)",
@@ -32,7 +32,7 @@ const package1 = [
     {
         title: "Basispakket",
         subtitle: "Meest gekozen",
-        price: "€2408",
+        price: "€2459",
         bg: "green.600",
         features: [
             "34 rijlessen (17x blokuur 100 minuten)",
@@ -46,7 +46,7 @@ const package1 = [
     {
         title: "Normaal  en meest gekozen pakket",
         subtitle: "Meest gekozen",
-        price: "€2780",
+        price: "€2840",
         bg: "green.600",
         features: [
             "40 rijlessen (20x blokuur 100 min)",
@@ -60,7 +60,7 @@ const package1 = [
     {
         title: "GARANTIEPAKKET",
         subtitle: "Complete rijopleiding met examengarantie",
-        price: "€3152",
+        price: "€3221",
         bg: "orange.600",
         features: [
             "46 rijlessen (23x blokuur 100 min)",
@@ -77,7 +77,7 @@ const package1 = [
     {
         title: "Semi X L pakket ",
         subtitle: "Complete rijopleiding met examengarantie",
-        price: "€4020",
+        price: "€4110",
         bg: "orange.600",
         features: [
             "60 rijlessen (30x blokuur 100 min)",
@@ -94,7 +94,7 @@ const package1 = [
     {
         title: "XXL Rijlessen pakket ",
         subtitle: "Complete rijopleiding met examengarantie",
-        price: "€62 per uur 50 minuteen (losse les)",
+        price: "€63.50 per uur 60 minuteen (losse les)",
         bg: "green.600",
         features: [
             "Tot leerling klaar bent en instructeur advies tot cbr examen"
@@ -103,7 +103,7 @@ const package1 = [
     }
 ];
 
-const package2 = [
+/*const package2 = [
     {
         title: "Starterspakket",
         subtitle: "Direct starten met lessen",
@@ -149,7 +149,7 @@ const package2 = [
         ],
         cta: "Gratis proefles aanvragen"
     }
-];
+];*/
 
 // const package3 = [
 //     {
@@ -262,7 +262,7 @@ export default function LessonPackage({ last }:any) {
                 subHeading="Autorijles in een handgeschakelde lesauto voor een rijbewijs B."
             />
 
-            <PackageListing
+            {/*<PackageListing
                 columns={[1, 1, 1, 3]}
                 packages={package2}
                 heading="Automaat lespakketten"
