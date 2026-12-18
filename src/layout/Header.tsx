@@ -49,6 +49,24 @@ export default function Header() {
     const [openDropdownIndex, setOpenDropdownIndex] = useState<number | null>(
         null
     );
+    const [lang, setLang] = useState<"nl" | "en">(() =>
+        typeof document !== "undefined" && document.cookie.includes("googtrans=/nl/en")
+            ? "en"
+            : "nl"
+    );
+
+    const toggleLanguage = () => {
+        const nextLang: "nl" | "en" = lang === "nl" ? "en" : "nl";
+        document.cookie = `googtrans=/nl/${nextLang}; path=/`;
+
+        const select = document.querySelector<HTMLSelectElement>(".goog-te-combo");
+        if (select) {
+            select.value = nextLang;
+            select.dispatchEvent(new Event("change", { bubbles: true }));
+        }
+
+        setLang(nextLang);
+    };
 
     const navLinks = [
         { tile: "Home", link: "/", asChildren: [] },
@@ -329,6 +347,24 @@ export default function Header() {
                                         )}
                                     </Text>
                                 ))}
+                                <Button
+                                    className="notranslate"
+                                    size="xs"
+                                    variant="outline"
+                                    color="white"
+                                    borderColor="whiteAlpha.600"
+                                    _hover={{ bg: "whiteAlpha.200", color: "#A8D5BA" }}
+                                    leftIcon={
+                                        <Icon
+                                            as={MdLanguage as unknown as React.ElementType}
+                                            boxSize={4}
+                                        />
+                                    }
+                                    onClick={toggleLanguage}
+                                    aria-label="Translate website"
+                                >
+                                    {lang === "nl" ? "English" : "Nederlands"}
+                                </Button>
                             </HStack>
                         </Hide>
 
@@ -471,6 +507,26 @@ export default function Header() {
                                             )}
                                     </Box>
                                 ))}
+                                <Button
+                                    className="notranslate"
+                                    size="sm"
+                                    variant="outline"
+                                    colorScheme="teal"
+                                    w="100%"
+                                    leftIcon={
+                                        <Icon
+                                            as={MdLanguage as unknown as React.ElementType}
+                                            boxSize={4}
+                                        />
+                                    }
+                                    onClick={() => {
+                                        toggleLanguage();
+                                        onClose();
+                                    }}
+                                    aria-label="Translate website"
+                                >
+                                    {lang === "nl" ? "English" : "Nederlands"}
+                                </Button>
                             </VStack>
                         </DrawerBody>
                     </DrawerContent>
