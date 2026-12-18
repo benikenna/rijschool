@@ -9,7 +9,7 @@ import {
 } from "@chakra-ui/react";
 import { capCase } from "../../utils/utils";
 import { useState } from "react";
-// import emailjs from "@emailjs/browser";
+import { ADMIN_EMAIL } from "../../constants/config";
 
 export default function TrialForm() {
     const toast = useToast();
@@ -30,47 +30,83 @@ export default function TrialForm() {
     const handleChange = (e: any) =>
         setFormData({ ...formData, [e.target.name]: e.target.value });
 
-    const handleSubmit = () => {
+    const handleSubmit = async () => {
         setLoading(true);
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 15000);
 
-        emailjs
-            .send(
-                "",
-                "template_vvc0wek",
-                formData,
-                "GAM0HXSusDBk261SD"
-            )
-            .then(() => {
-                toast({
-                    title: "Message sent.",
-                    description: "We've received your message.",
-                    status: "success",
-                    duration: 5000,
-                    isClosable: true
-                });
-                setFormData({
-                    name: "",
-                    email: "",
-                    education: "",
-                    dob: "",
-                    resident: "",
-                    postCode: "",
-                    address: "",
-                    phoneNumber: "",
-                    foundUs: "",
-                    optMessage: ""
-                });
-                setLoading(false);
-            })
-            .catch(e => {
-                toast({
-                    title: "Error",
-                    description: "Failed to send message.",
-                    status: "error",
-                    duration: 5000,
-                    isClosable: true
-                });
+        try {
+            const response = await fetch(
+                `https://formsubmit.co/ajax/${encodeURIComponent(ADMIN_EMAIL)}`,
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        Accept: "application/json"
+                    },
+                    signal: controller.signal,
+                    body: JSON.stringify({
+                        _subject: `Nieuwe gratis proefles aanvraag - ${formData.name}`,
+                        _replyto: formData.email,
+                        _template: "table",
+                        _captcha: "false",
+                        Opleiding: formData.education,
+                        Naam: formData.name,
+                        Geboortedatum: formData.dob,
+                        Email: formData.email,
+                        Woonplaats: formData.resident,
+                        Postcode: formData.postCode,
+                        Adres: formData.address || "-",
+                        Telefoonnummer: formData.phoneNumber,
+                        "Hoe heb je ons gevonden": formData.foundUs,
+                        Bericht: formData.optMessage || "-"
+                    })
+                }
+            );
+
+            const result = await response.json();
+            if (!response.ok || result?.success === "false" || result?.success === false) {
+                throw new Error(result?.message || "Failed to send message.");
+            }
+
+            toast({
+                title: "Aanvraag verzonden.",
+                description: "We hebben je aanvraag voor een gratis proefles ontvangen.",
+                status: "success",
+                duration: 5000,
+                isClosable: true
             });
+
+            setFormData({
+                name: "",
+                email: "",
+                education: "",
+                dob: "",
+                resident: "",
+                postCode: "",
+                address: "",
+                phoneNumber: "",
+                foundUs: "",
+                optMessage: ""
+            });
+        } catch (error: any) {
+            console.error("Trial form submission error:", error);
+            const message =
+                error?.name === "AbortError"
+                    ? "Verzoek duurde te lang. Probeer het opnieuw."
+                    : error?.message || "Er is iets misgegaan. Probeer het later opnieuw.";
+
+            toast({
+                title: "Fout bij verzenden",
+                description: message,
+                status: "error",
+                duration: 6000,
+                isClosable: true
+            });
+        } finally {
+            clearTimeout(timeoutId);
+            setLoading(false);
+        }
     };
 
     return (
