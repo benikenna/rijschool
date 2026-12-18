@@ -16,70 +16,94 @@ import TrialForm from "../Form/TrialFrom";
 
 const package1 = [
     {
-        title: "Actiepakket",
-        subtitle: "Alleen voor beginnende leerlingen",
-        price: "€560",
-        bg: "blue.600",
-        features: [
-            "10 rijlessen (5x blokuur 120 min)",
-            "€50,- pakket korting",
-            "Direct beginnen",
-            "Vanaf 16,5 jaar",
-            "Goedkoper kan niet!"
-        ],
-        cta: "Direct aanmelden"
-    },
-    {
-        title: "Starterspakket",
+        title: "Ervaren bestuurder",
         subtitle: "Direct starten met lessen",
-        price: "€1625",
+        price: "€1887.50",
         bg: "orange.500",
         features: [
-            "25 rijlessen (12x blokuur 100 min)",
-            "€50,- pakket korting",
+            "25 rijlessen (13x blokuur 100 minuten)",
             "Inclusief praktijkexamen",
             "Inclusief voorrijden",
             "Vanaf 16,5 jaar",
-            "Betalen in termijnen"
+            "Betalen in 4 termijnen"    
         ],
         cta: "Gratis proefles aanvragen"
     },
     {
         title: "Basispakket",
         subtitle: "Meest gekozen",
-        price: "€2175",
+        price: "€2459",
         bg: "green.600",
         features: [
-            "35 rijlessen (17x blokuur 100 min)",
-            "€50,- pakket korting",
+            "34 rijlessen (17x blokuur 100 minuten)",
             "Inclusief praktijkexamen",
             "Inclusief voorrijden",
             "Vanaf 16,5 jaar",
-            "Betalen in termijnen"
+            "Betalen in 4 termijnen"
+        ],
+        cta: "Gratis proefles aanvragen"
+    },
+    {
+        title: "Normaal  en meest gekozen pakket",
+        subtitle: "Meest gekozen",
+        price: "€2840",
+        bg: "green.600",
+        features: [
+            "40 rijlessen (20x blokuur 100 min)",
+            "Inclusief praktijkexamen",
+            "Inclusief voorrijden",
+            "Vanaf 16,5 jaar",
+            "Betalen in 4 termijnen"
         ],
         cta: "Gratis proefles aanvragen"
     },
     {
         title: "GARANTIEPAKKET",
         subtitle: "Complete rijopleiding met examengarantie",
-        price: "€3125",
+        price: "€3221",
         bg: "orange.600",
         features: [
-            "45 rijlessen (22x blokuur 100 min)",
-            "€50,- pakket korting",
+            "46 rijlessen (23x blokuur 100 min)",
             "Inclusief tussentijdse toets",
             "Inclusief voorrijden",
             "Inclusief praktijkexamen",
             "Inclusief gratis herexamen",
             "Inclusief theoriecursus",
             "Vanaf 16,5 jaar",
-            "Betalen in termijnen"
+            "Betalen in 4 termijnen"
+        ],
+        cta: "Gratis proefles aanvragen"
+    },
+    {
+        title: "Semi X L pakket ",
+        subtitle: "Complete rijopleiding met examengarantie",
+        price: "€4110",
+        bg: "orange.600",
+        features: [
+            "60 rijlessen (30x blokuur 100 min)",
+            "Inclusief tussentijdse toets",
+            "Inclusief voorrijden",
+            "Inclusief praktijkexamen",
+            "Inclusief gratis herexamen",
+            "Inclusief theoriecursus",
+            "Vanaf 16,5 jaar",
+            "Betalen in 4 termijnen"
+        ],
+        cta: "Gratis proefles aanvragen"
+    },
+    {
+        title: "XXL Rijlessen pakket ",
+        subtitle: "Complete rijopleiding met examengarantie",
+        price: "€63.50 per uur 60 minuteen (losse les)",
+        bg: "green.600",
+        features: [
+            "Tot leerling klaar bent en instructeur advies tot cbr examen"
         ],
         cta: "Gratis proefles aanvragen"
     }
 ];
 
-const package2 = [
+/*const package2 = [
     {
         title: "Starterspakket",
         subtitle: "Direct starten met lessen",
@@ -87,7 +111,6 @@ const package2 = [
         bg: "orange.500",
         features: [
             "25 rijlessen (12x blokuur 100 min)",
-            "€50,- pakket korting",
             "Inclusief praktijkexamen",
             "Inclusief voorrijden",
             "Vanaf 16,5 jaar",
@@ -102,7 +125,6 @@ const package2 = [
         bg: "green.600",
         features: [
             "35 rijlessen (17x blokuur 100 min)",
-            "€50,- pakket korting",
             "Inclusief praktijkexamen",
             "Inclusief voorrijden",
             "Vanaf 16,5 jaar",
@@ -117,7 +139,6 @@ const package2 = [
         bg: "orange.600",
         features: [
             "45 rijlessen (22x blokuur 100 min)",
-            "€50,- pakket korting",
             "Inclusief tussentijdse toets",
             "Inclusief voorrijden",
             "Inclusief praktijkexamen",
@@ -128,61 +149,59 @@ const package2 = [
         ],
         cta: "Gratis proefles aanvragen"
     }
-];
+];*/
 
-const package3 = [
-    {
-        title: "Start and Go",
-        subtitle: "Voor een snelle start",
-        price: "€500",
-        bg: "blue.600",
-        features: [
-            "10 rijlessen (5x blokuur 100 min)",
-            "€100,- pakket korting",
-            "Direct beginnen"
-        ],
-        cta: "Direct aanmelden"
-    },
-    {
-        title: "AVB pakket",
-        subtitle: "Voertuigbeheersing",
-        price: "€700",
-        bg: "orange.500",
-        features: [
-            "10 rijlessen (5x blokuur 100 min)",
-            "€50,- pakket korting",
-            "Inclusief AVB examen"
-        ],
-        cta: "Direct aanmelden"
-    },
-    {
-        title: "AVD pakket",
-        subtitle: "Verkeersdeelneming",
-        price: "€800",
-        bg: "green.600",
-        features: [
-            "10 rijlessen (5x blokuur 100 min",
-            "€50,- pakket korting",
-            "Inclusief AVD examen"
-        ],
-        cta: "Direct aanmelden"
-    },
-    {
-        title: "READY TO RIDE",
-        subtitle: "Actiepakket",
-        price: "€1500",
-        bg: "orange.600",
-        features: [
-            "20 rijlessen (10x blokuur 100 min)",
-            "€100,- pakket korting",
-            "Inclusief GRATIS proefles",
-            "Inclusief AVB examen",
-            "Inclusief AVD examen",
-            "Betalen in 2 termijnen mogelijk"
-        ],
-        cta: "Gratis proefles aanvragen"
-    }
-];
+// const package3 = [
+//     {
+//         title: "Start and Go",
+//         subtitle: "Voor een snelle start",
+//         price: "€500",
+//         bg: "blue.600",
+//         features: [
+//             "10 rijlessen (5x blokuur 100 min)",
+//             "€100,- pakket korting",
+//             "Direct beginnen"
+//         ],
+//         cta: "Direct aanmelden"
+//     },
+//     {
+//         title: "AVB pakket",
+//         subtitle: "Voertuigbeheersing",
+//         price: "€700",
+//         bg: "orange.500",
+//         features: [
+//             "10 rijlessen (5x blokuur 100 min)",
+//             "Inclusief AVB examen"
+//         ],
+//         cta: "Direct aanmelden"
+//     },
+//     {
+//         title: "AVD pakket",
+//         subtitle: "Verkeersdeelneming",
+//         price: "€800",
+//         bg: "green.600",
+//         features: [
+//             "10 rijlessen (5x blokuur 100 min",
+//             "Inclusief AVD examen"
+//         ],
+//         cta: "Direct aanmelden"
+//     },
+//     {
+//         title: "READY TO RIDE",
+//         subtitle: "Actiepakket",
+//         price: "€1500",
+//         bg: "orange.600",
+//         features: [
+//             "20 rijlessen (10x blokuur 100 min)",
+//             "€100,- pakket korting",
+//             "Inclusief GRATIS proefles",
+//             "Inclusief AVB examen",
+//             "Inclusief AVD examen",
+//             "Betalen in 2 termijnen mogelijk"
+//         ],
+//         cta: "Gratis proefles aanvragen"
+//     }
+// ];
 
 const package4 = [
     {
@@ -243,7 +262,7 @@ export default function LessonPackage({ last }:any) {
                 subHeading="Autorijles in een handgeschakelde lesauto voor een rijbewijs B."
             />
 
-            <PackageListing
+            {/*<PackageListing
                 columns={[1, 1, 1, 3]}
                 packages={package2}
                 heading="Automaat lespakketten"

@@ -1,9 +1,9 @@
-import { Box, Button, Heading, Icon, Image, Text } from "@chakra-ui/react";
+import { Box, Heading, Icon, Image, Text } from "@chakra-ui/react";
 import Section from "../../../common/Section";
 import { MdPhone } from "react-icons/md";
 import ContactBtns from "../../../common/Button/ContactBtns";
 
-import imagery from "../../../assets/img/sec1.webp";
+import imagery from "../../../assets/img/picture4.jpeg";
 import { Container } from "../../../styling/layout";
 
 export default function Section2() {

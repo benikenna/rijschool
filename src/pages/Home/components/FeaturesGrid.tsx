@@ -30,12 +30,12 @@ const features = [
         title: "Betalen in termijnen",
         description:
             "Wil je niet alles in 1 keer betalen? Je kunt de lespakket die bij jou past veilig via iDeal betalen in termijnen!"
-    },
-    {
+    }
+    /*{
         title: "Schakel en automaat",
         description:
             "Je hebt bij ons de keuze om rijles te volgen in een handgeschakelde of automaat lesauto."
-    }
+   }*/
 ];
 
 export default function FeaturesGrid() {
