@@ -21,7 +21,7 @@ const package1 = [
         price: "€1887.50",
         bg: "orange.500",
         features: [
-            "25 rijlessen (13x blokuur 100 minuten)",
+            "25 rijlessen (13x blokuur)",
             "Inclusief praktijkexamen",
             "Inclusief voorrijden",
             "Vanaf 16,5 jaar",
@@ -35,7 +35,7 @@ const package1 = [
         price: "€2459",
         bg: "green.600",
         features: [
-            "34 rijlessen (17x blokuur 100 minuten)",
+            "34 rijlessen (17x blokuur)",
             "Inclusief praktijkexamen",
             "Inclusief voorrijden",
             "Vanaf 16,5 jaar",
@@ -49,7 +49,7 @@ const package1 = [
         price: "€2840",
         bg: "green.600",
         features: [
-            "40 rijlessen (20x blokuur 100 min)",
+            "40 rijlessen (20x blokuur)",
             "Inclusief praktijkexamen",
             "Inclusief voorrijden",
             "Vanaf 16,5 jaar",
@@ -63,7 +63,7 @@ const package1 = [
         price: "€3221",
         bg: "orange.600",
         features: [
-            "46 rijlessen (23x blokuur 100 min)",
+            "46 rijlessen (23x blokuur)",
             "Inclusief tussentijdse toets",
             "Inclusief voorrijden",
             "Inclusief praktijkexamen",
@@ -80,7 +80,7 @@ const package1 = [
         price: "€4110",
         bg: "orange.600",
         features: [
-            "60 rijlessen (30x blokuur 100 min)",
+            "60 rijlessen (30x blokuur)",
             "Inclusief tussentijdse toets",
             "Inclusief voorrijden",
             "Inclusief praktijkexamen",
