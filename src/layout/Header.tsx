@@ -160,6 +160,7 @@ export default function Header() {
         },
         // {tile: "Werken bij DIEP", link: '/werken-bij-diep', asChildren: []},
         // {tile: "Reviews", link: '/reviews', asChildren: []},
+        { tile: "Success Stories", link: "/success-stories", asChildren: [] },
         { tile: "Contact", link: "/contact", asChildren: [] }
         // {tile: "Driving School", link: '/driving-school', asChildren: []},
     ];

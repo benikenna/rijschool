@@ -1,8 +1,10 @@
 import { lazy } from 'react'
 import Layout from '../layout/Layout'
+//import Success from '../pages/Success/Success';
 
 const Home = lazy(() => import("../pages/Home/Home"));
 const OverOns = lazy(() => import("../pages/OverOns/OverOns"));
+const Success = lazy(() => import("../pages/Success/Success"));
 const Tarieven = lazy(() => import("../pages/Tarieven/Tarieven"));
 const LesenVanaf = lazy(() => import("../pages/LessenVanaf/LessenVanaf"));
 const TheorieExamen = lazy(() => import("../pages/TheorieExamen/TheorieExamen"));
@@ -35,6 +37,12 @@ const routeConfig = [
     {
         path: "/over-ons",
         component: OverOns,
+        auth: false,
+        layout: Layout,
+    },
+        {
+        path: "/success-stories",
+        component: Success,
         auth: false,
         layout: Layout,
     },
