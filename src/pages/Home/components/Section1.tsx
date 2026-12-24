@@ -20,19 +20,18 @@ export default function Section1() {
                 leftContent={
                     <VStack align="start">
                         <Heading size="lg">
-                            Actie! De eerste 10 lessen voor maar
-                            <Text ml={1} as="span" color="#00AEEF">
-                                €570.25,-
-                            </Text>
+                            Actie! Gratis herexamen 15 rijlessen
+                            {/*<Text ml={1} as="span" color="#00AEEF">
+                             €570.25,
+                            </Text>*/}
                         </Heading>
 
                         <Text fontSize="14px">
-                            Naast de standaardpakketten die wij aanbieden loopt
-                            er momenteel ook een tijdelijke actie bij ons.{" "}
-                            <br />
-                            <Text as="b">
-                                Met onze pakketten bespaar je maar liefst €100,-
-                            </Text>
+                            Genoeg lessen om te slagen zonder stress.{" "}
+                            {/* <br />
+                           <Text as="b">
+                               // Met onze pakketten bespaar je maar liefst €100,-
+                            </Text>*/}
                         </Text>
                         <Text
                             fontSize="12px"
@@ -41,37 +40,9 @@ export default function Section1() {
                         >
                             *de actie is alleen geldig voor beginnende
                             leerlingen.
-                        </Text>
-                        <Text fontSize="14px">
-                            Bekijk hier de{" "}
-                            <Text
-                                as="span"
-                                color="orange.500"
-                                fontWeight="bold"
-                            >
-                                actievoorwaarden
-                            </Text>
-                        </Text>
+                        </Text>                       
 
-                        <VStack align="start" pt={2}>
-                            {[
-                                "Goedkoopste van Nederland",
-                                "10 rijlessen (5 blokuren)",
-                                "€57.25,- per uur",
-                                "Beperkt aantal plekken beschikbaar"
-                            ].map((item, i) => (
-                                <Text key={i} fontSize={["14px", "12px"]}>
-                                    <Icon
-                                        as={
-                                            MdCheckCircleOutline as unknown as React.ElementType
-                                        }
-                                        color="green.400"
-                                        mr={2}
-                                    />
-                                    {item}
-                                </Text>
-                            ))}
-                        </VStack>
+                        
 
                         <Text fontWeight="medium" mt={4}>
                             Meld je snel aan want vol = vol!
