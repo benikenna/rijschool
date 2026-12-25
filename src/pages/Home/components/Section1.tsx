@@ -7,7 +7,7 @@ import {
     VStack
 } from "@chakra-ui/react";
 import Section from "../../../common/Section";
-import { MdCheckCircleOutline, MdPhone } from "react-icons/md";
+import { MdOutlineArrowForward, MdPhone } from "react-icons/md";
 
 import imagery from "../../../assets/img/picture4.jpeg";
 import ContactBtns from "../../../common/Button/ContactBtns";
