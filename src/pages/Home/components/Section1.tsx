@@ -20,7 +20,7 @@ export default function Section1() {
                 leftContent={
                     <VStack align="start">
                         <Heading size="lg">
-                            Actie! Gratis herexamen 15 rijlessen
+                            Actie! Gratis herexamen 15 rijlessen.
                             {/*<Text ml={1} as="span" color="#00AEEF">
                              €570.25,
                             </Text>*/}
