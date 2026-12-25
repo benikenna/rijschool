@@ -31,7 +31,7 @@ export default function Section1() {
                         
                         <VStack align="start" p={5}>
                             <Heading size="xl">
-                                Over RijSchool Traffic Opleidingen
+                                Success Stories
                             </Heading>
 
                            {/* <Text fontSize="14px" py={2}>
