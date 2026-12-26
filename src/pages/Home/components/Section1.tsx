@@ -1,4 +1,3 @@
-
 import {
     Box,
     Heading,
@@ -7,33 +6,6 @@ import {
     Text,
     VStack
 } from "@chakra-ui/react";
-
-import Section from "../../../common/Section";
-import { MdPhone } from "react-icons/md";
-
-import imagery from "../../../assets/img/picture4.jpeg";
-import ContactBtns from "../../../common/Button/ContactBtns";
-
-export default function Section1() {
-    return (
-        <Box my={10}>
-            <Section
-                leftContent={
-                    <VStack align="start">
-                        <Heading size="lg">
-                            Actie! Gratis herexamen 15 rijlessen Genoed
-                            lessen om te slagen zonder stress
-                        </Heading>
-                        
-import {
-    Box,
-    Heading,
-    Icon,
-    Image,
-    Text,
-    VStack
-} from "@chakra-ui/react";
-
 import Section from "../../../common/Section";
 import { MdCheckCircleOutline, MdPhone } from "react-icons/md";
 
@@ -50,7 +22,7 @@ export default function Section1() {
                             Actie! Gratis herexamen 15 rijlessen Genoed
                             lessen om te slagen zonder stress
                         </Heading>
-                         <VStack align="start" pt={2}>
+                       <VStack align="start" pt={2}>
                             {[
                                 "Goedkoopste van Nederland",
                                 "10 rijlessen (5 blokuren)",
@@ -69,12 +41,17 @@ export default function Section1() {
                                 </Text>
                             ))}
                         </VStack>
+
                         <Text fontWeight="medium" mt={4}>
                             Meld je snel aan want vol = vol!
                         </Text>
 
                         <ContactBtns
-                            leftIcon={<Icon as={MdPhone} />}
+                            leftIcon={
+                                <Icon
+                                    as={MdPhone as unknown as React.ElementType}
+                                />
+                            }
                             leftText="+31685841714"
                             rightText="Direct aanmelden"
                         />
@@ -89,4 +66,3 @@ export default function Section1() {
         </Box>
     );
 }
-
