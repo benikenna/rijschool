@@ -27,7 +27,7 @@ export default function Section1() {
                             </Text>*/}
                         </Heading>
 
-                        <Text fontSize="14px">
+                        {/* <Text fontSize="14px">
                             Naast de standaardpakketten die wij aanbieden loopt
                             er momenteel ook een tijdelijke actie bij ons.{" "}
                             <br />
@@ -72,7 +72,7 @@ export default function Section1() {
                                     {item}
                                 </Text>
                             ))}
-                        </VStack>
+                        </VStack>*/}
 
                         <Text fontWeight="medium" mt={4}>
                             Meld je snel aan want vol = vol!
