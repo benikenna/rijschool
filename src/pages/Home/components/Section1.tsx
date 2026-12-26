@@ -22,24 +22,8 @@ export default function Section1() {
                             Actie! Gratis herexamen 15 rijlessen Genoed
                             lessen om te slagen zonder stress
                         </Heading>
-<VStack align="start" pt={2}>
-                            {[
-                                "Goedkoopste van Nederland",
-                                "10 rijlessen (5 blokuren)",
-                                "€57.25,- per uur",
-                                "Beperkt aantal plekken beschikbaar"
-                            ].map((item, i) => (
-                                <Text key={i} fontSize={["14px", "12px"]}>
-                                    <Icon
-                                        as={
-                                            MdCheckCircleOutline as unknown as React.ElementType
-                                        }
-                                        color="green.400"
-                                        mr={2}
-                                    />
-                                    {item}
-                                </Text>
-                            ))}
+                        <VStack align="start" pt={2}>
+                          
                         </VStack>
 
                         <Text fontWeight="medium" mt={4}>
