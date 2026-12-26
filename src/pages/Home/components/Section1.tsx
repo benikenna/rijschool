@@ -90,24 +90,3 @@ export default function Section1() {
     );
 }
 
-
-                        <Text fontWeight="medium" mt={4}>
-                            Meld je snel aan want vol = vol!
-                        </Text>
-
-                        <ContactBtns
-                            leftIcon={<Icon as={MdPhone} />}
-                            leftText="+31685841714"
-                            rightText="Direct aanmelden"
-                        />
-                    </VStack>
-                }
-                rightContent={
-                    <Box borderRadius="lg" overflow="hidden" w="100%">
-                        <Image src={imagery} alt="" w="100%" h="auto" />
-                    </Box>
-                }
-            />
-        </Box>
-    );
-}
