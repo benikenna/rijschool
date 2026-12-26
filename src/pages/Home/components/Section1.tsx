@@ -24,7 +24,6 @@ export default function Section1() {
                         </Heading>
                      <VStack align="start" pt={2}>
                             {[
-                                "Goedkoopste van Nederland",
                                 "Beperkt aantal plekken beschikbaar"
                             ].map((item, i) => (
                                 <Text key={i} fontSize={["14px", "12px"]}>
