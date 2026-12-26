@@ -14,37 +14,15 @@ import ContactBtns from "../../../common/Button/ContactBtns";
 
 export default function Section1() {
     return (
-        // <Container>
         <Box my={10}>
             <Section
                 leftContent={
                     <VStack align="start">
                         <Heading size="lg">
                             Actie! Gratis herexamen 15 rijlessen Genoed
-                            lessen om te slegen zonder stress                            
-                        </Heading>                       
+                            lessen om te slagen zonder stress
+                        </Heading>
 
-                        
-                        
-                         <VStack align="start" pt={2}>
-                            {[
-                                "Goedkoopste van Nederland",
-                                "10 rijlessen (5 blokuren)",
-                                "€57.25,- per uur",
-                                "Beperkt aantal plekken beschikbaar"
-                            ].map((item, i) => (
-                                <Text key={i} fontSize={["14px", "12px"]}>
-                                    <Icon
-                                        as={
-                                            MdCheckCircleOutline as unknown as React.ElementType
-                                        }
-                                        color="green.400"
-                                        mr={2}
-                                    />
-                                    {item}
-                                </Text>
-                            ))}
-                        </VStack>
                         <Text fontWeight="medium" mt={4}>
                             Meld je snel aan want vol = vol!
                         </Text>
@@ -59,9 +37,6 @@ export default function Section1() {
                             rightText="Direct aanmelden"
                         />
                     </VStack>
-                      
-
-               
                 }
                 rightContent={
                     <Box borderRadius="lg" overflow="hidden" w="100%">
@@ -70,6 +45,5 @@ export default function Section1() {
                 }
             />
         </Box>
-        // </Container>
     );
 }
