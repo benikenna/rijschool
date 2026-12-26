@@ -20,10 +20,11 @@ export default function Section1() {
                 leftContent={
                     <VStack align="start">
                         <Heading size="lg">
-                            Actie! De eerste 10 lessen voor maar.....
-                            <Text ml={1} as="span" color="#00AEEF">
+                            Actie! Gratis herexamen 15 rijlessen
+                            Genoeg lessen om te slegen zonder stress
+                            {/* <Text ml={1} as="span" color="#00AEEF">
                                 €570.25,-
-                            </Text>
+                            </Text>*/}
                         </Heading>
 
                         <Text fontSize="14px">
