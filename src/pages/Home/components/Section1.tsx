@@ -20,28 +20,10 @@ export default function Section1() {
                 leftContent={
                     <VStack align="start">
                         <Heading size="lg">
-                            Actie! De eerste 10 lessen voor maar
-                            <Text ml={1} as="span" color="#00AEEF">
-                                €570.25,-
-                            </Text>
-                        </Heading>
-
-                        <Text fontSize="14px">
-                            Naast de standaardpakketten die wij aanbieden loopt
-                            er momenteel ook een tijdelijke actie bij ons.{" "}
-                            <br />
-                            <Text as="b">
-                                Met onze pakketten bespaar je maar liefst €100,-
-                            </Text>
-                        </Text>
-                        <Text
-                            fontSize="12px"
-                            fontStyle="italic"
-                            color="gray.600"
-                        >
-                            *de actie is alleen geldig voor beginnende
-                            leerlingen.
-                        </Text>
+                            Actie! Gratis herexamen 15 rijlessen Genoed
+                            lessen om te slegen zonder stress                            
+                        </Heading>                       
+                        
                         <Text fontSize="14px">
                             Bekijk hier de{" "}
                             <Text
