@@ -22,9 +22,7 @@ export default function Section1() {
                             Actie! Gratis herexamen 15 rijlessen Genoed
                             lessen om te slagen zonder stress
                         </Heading>
-                       <VStack align="start">
-                            {}
-                        </VStack>
+                  
 
                         <Text fontWeight="medium" mt={4}>
                             Meld je snel aan want vol = vol!
