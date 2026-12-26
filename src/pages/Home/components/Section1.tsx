@@ -24,37 +24,6 @@ export default function Section1() {
                             lessen om te slegen zonder stress                            
                         </Heading>                       
                         
-                        <Text fontSize="14px">
-                            Bekijk hier de{" "}
-                            <Text
-                                as="span"
-                                color="orange.500"
-                                fontWeight="bold"
-                            >
-                                actievoorwaarden
-                            </Text>
-                        </Text>
-
-                        <VStack align="start" pt={2}>
-                            {[
-                                "Goedkoopste van Nederland",
-                                "10 rijlessen (5 blokuren)",
-                                "€57.25,- per uur",
-                                "Beperkt aantal plekken beschikbaar"
-                            ].map((item, i) => (
-                                <Text key={i} fontSize={["14px", "12px"]}>
-                                    <Icon
-                                        as={
-                                            MdCheckCircleOutline as unknown as React.ElementType
-                                        }
-                                        color="green.400"
-                                        mr={2}
-                                    />
-                                    {item}
-                                </Text>
-                            ))}
-                        </VStack>
-
                         <Text fontWeight="medium" mt={4}>
                             Meld je snel aan want vol = vol!
                         </Text>
