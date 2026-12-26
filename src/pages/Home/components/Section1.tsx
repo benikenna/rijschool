@@ -34,16 +34,16 @@ export default function Section1() {
                             <Text as="b">
                                 Met onze pakketten bespaar je maar liefst €100,-
                             </Text>
-                        </Text>
-                        <Text
+                        </Text>*/}
+                        {/* <Text
                             fontSize="12px"
                             fontStyle="italic"
                             color="gray.600"
                         >
                             *de actie is alleen geldig voor beginnende
                             leerlingen.
-                        </Text>
-                        <Text fontSize="14px">
+                        </Text>*/}
+                       {/* <Text fontSize="14px">
                             Bekijk hier de{" "}
                             <Text
                                 as="span"
@@ -52,9 +52,9 @@ export default function Section1() {
                             >
                                 actievoorwaarden
                             </Text>
-                        </Text>
+                        </Text>*/}
 
-                        <VStack align="start" pt={2}>
+                        {/*<VStack align="start" pt={2}>
                             {[
                                 "Goedkoopste van Nederland",
                                 "10 rijlessen (5 blokuren)",
