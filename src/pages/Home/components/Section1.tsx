@@ -24,6 +24,72 @@ export default function Section1() {
                             Actie! Gratis herexamen 15 rijlessen Genoed
                             lessen om te slagen zonder stress
                         </Heading>
+                        
+import {
+    Box,
+    Heading,
+    Icon,
+    Image,
+    Text,
+    VStack
+} from "@chakra-ui/react";
+
+import Section from "../../../common/Section";
+import { MdPhone } from "react-icons/md";
+
+import imagery from "../../../assets/img/picture4.jpeg";
+import ContactBtns from "../../../common/Button/ContactBtns";
+
+export default function Section1() {
+    return (
+        <Box my={10}>
+            <Section
+                leftContent={
+                    <VStack align="start">
+                        <Heading size="lg">
+                            Actie! Gratis herexamen 15 rijlessen Genoed
+                            lessen om te slagen zonder stress
+                        </Heading>
+                         <VStack align="start" pt={2}>
+                            {[
+                                "Goedkoopste van Nederland",
+                                "10 rijlessen (5 blokuren)",
+                                "€57.25,- per uur",
+                                "Beperkt aantal plekken beschikbaar"
+                            ].map((item, i) => (
+                                <Text key={i} fontSize={["14px", "12px"]}>
+                                    <Icon
+                                        as={
+                                            MdCheckCircleOutline as unknown as React.ElementType
+                                        }
+                                        color="green.400"
+                                        mr={2}
+                                    />
+                                    {item}
+                                </Text>
+                            ))}
+                        </VStack>
+                        <Text fontWeight="medium" mt={4}>
+                            Meld je snel aan want vol = vol!
+                        </Text>
+
+                        <ContactBtns
+                            leftIcon={<Icon as={MdPhone} />}
+                            leftText="+31685841714"
+                            rightText="Direct aanmelden"
+                        />
+                    </VStack>
+                }
+                rightContent={
+                    <Box borderRadius="lg" overflow="hidden" w="100%">
+                        <Image src={imagery} alt="" w="100%" h="auto" />
+                    </Box>
+                }
+            />
+        </Box>
+    );
+}
+
 
                         <Text fontWeight="medium" mt={4}>
                             Meld je snel aan want vol = vol!
