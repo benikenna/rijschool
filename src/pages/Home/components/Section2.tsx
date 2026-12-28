@@ -30,8 +30,7 @@ export default function HomeSection2() {
                                 {[
                                     "Direct zelf achter het stuur",
                                     "Vrijblijvend advies op maat",
-                                    "Direct weten hoeveel rijlessen je nodig hebt",
-                                    "De proefles is geheel vrijblijvend"
+                                    "Direct weten hoeveel rijlessen je nodig hebt"
                                 ].map((item, i) => (
                                     <Text key={i} fontSize={["14px", "12px"]}>
                                         <Icon
@@ -47,7 +46,7 @@ export default function HomeSection2() {
                             </VStack>
 
                             <Heading size="lg" mt={5}>
-                                Vrijblijvende proefles!
+                                Proefles!
                             </Heading>
                             <Text fontSize="xs" py={2}>
                                 Voorafgaand aan je reguliere rijlessen, begin je
