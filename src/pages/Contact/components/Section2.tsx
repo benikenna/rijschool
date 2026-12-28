@@ -162,7 +162,7 @@ export default function Section2() {
                 }
                 rightContent={
                     <Box borderRadius="lg" overflow="hidden" w="100%">
-                       {/* <Map height={"583"} />*/}
+                        <Map height={"583"} />
                     </Box>
                 }
             />
