@@ -255,9 +255,9 @@ const Footer = () => {
                             ))}
                         </VStack>
 
-                        {/* <Box mt={4} borderRadius="md" overflow="hidden">
+                        <Box mt={4} borderRadius="md" overflow="hidden">
                             <Map />
-                        </Box> */}
+                        </Box>
                     </GridItem>
                 </Grid>
             </Box>
