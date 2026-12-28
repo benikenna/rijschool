@@ -28,44 +28,48 @@ export default function Section2() {
     const handleChange = (e: any) =>
         setFormData({ ...formData, [e.target.name]: e.target.value });
 
-    const handleSubmit = () => {
-        setLoading(true);
+    const handleSubmit = async () => {
+    setLoading(true);
 
-        emailjs
-            .send(
-                "",
-                "template_jmyogsc",
-                formData,
-                "GAM0HXSusDBk261SD"
-            )
-            .then(() => {
-                toast({
-                    title: "Message sent.",
-                    description: "We've received your message.",
-                    status: "success",
-                    duration: 5000,
-                    isClosable: true
-                });
-                setFormData({
-                    name: "",
-                    email: "",
-                    phoneNumber: "",
-                    message: ""
-                });
-                setLoading(false);
-            })
-            .catch((e: unknown) => {
-                setLoading(false);
-                toast({
-                    title: "Error",
-                    description: "Failed to send message.",
-                    status: "error",
-                    duration: 5000,
-                    isClosable: true
-                });
-            });
-    };
+    try {
+        await emailjs.send(
+            "service_7pkz34s",
+            "template_jmyogsc",
+            {
+                name: formData.name,
+                email: formData.email,
+                phoneNumber: formData.phoneNumber,
+                message: formData.message,
+            },
+            "GAM0HXSusDBk261SD"
+        );
 
+        toast({
+            title: "Message sent!",
+            description: "Your message has been delivered successfully.",
+            status: "success",
+            duration: 5000,
+            isClosable: true,
+        });
+
+        setFormData({
+            name: "",
+            email: "",
+            phoneNumber: "",
+            message: "",
+        });
+    } catch (error) {
+        toast({
+            title: "Error",
+            description: "Failed to send message. Please try again.",
+            status: "error",
+            duration: 5000,
+            isClosable: true,
+        });
+    } finally {
+        setLoading(false);
+    }
+};
     return (
         <Box my={10}>
             <Section
@@ -158,7 +162,7 @@ export default function Section2() {
                 }
                 rightContent={
                     <Box borderRadius="lg" overflow="hidden" w="100%">
-                        <Map height={"583"} />
+                       {/* <Map height={"583"} />*/}
                     </Box>
                 }
             />

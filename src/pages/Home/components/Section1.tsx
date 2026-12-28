@@ -19,7 +19,7 @@ export default function Section1() {
                 leftContent={
                     <VStack align="start">
                         <Heading size="lg">
-                            Actie! Gratis herexamen 15 rijlessen Genoed
+                            Actie! Gratis herexamen 15 rijlessen Genoeg
                             lessen om te slagen zonder stress.
                         </Heading>
                      <VStack align="start" pt={2}>

@@ -14,7 +14,7 @@ export default function Section1() {
             link: "tel:+31685841714"
         },
         { title: "Whatsapp", value: "+31685841714", img: contact2, link: "https://wa.me/+31685841714" },
-        { title: "Email", value: " traffic70@live.com", img: contact3, link: "mailto: traffic70@live.com" },
+        { title: "Email", value: " benikenna@gmail.com", img: contact3, link: "mailto: benikenna@gmail.com" },
     ];
 
     const openInNewTab = (path: string) => {

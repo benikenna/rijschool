@@ -255,15 +255,15 @@ const Footer = () => {
                             ))}
                         </VStack>
 
-                        <Box mt={4} borderRadius="md" overflow="hidden">
+                        {/* <Box mt={4} borderRadius="md" overflow="hidden">
                             <Map />
-                        </Box>
+                        </Box> */}
                     </GridItem>
                 </Grid>
             </Box>
 
             {/* Bottom Bar */}
-            <Box bg="#00AEEF" py={3}>
+           {/* <Box bg="#00AEEF" py={3}>
                 <Flex
                     direction={["column", "column", "column", "row"]}
                     justify="space-between"
@@ -294,7 +294,7 @@ const Footer = () => {
                         </SimpleGrid>
                     </Stack>
                 </Flex>
-            </Box>
+            </Box>*/}
         </Box>
     );
 };
